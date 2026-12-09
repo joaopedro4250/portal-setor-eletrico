@@ -1,0 +1,13 @@
+
+# Configurações e credenciais
+config/db.php
+
+# Dados e ambientes
+dados/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Arquivos exportados
+*.csv
+*.xlsx
